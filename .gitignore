@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+target/
+
+# Build artifacts
+*.so
+
+# Environment
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Anchor
+.anchor/
+test-ledger/
+
+# Logs
+*.log
